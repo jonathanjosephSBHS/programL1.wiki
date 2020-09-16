@@ -26,7 +26,7 @@ d - move right
 What sprites are involved?  
 
 
-Player Sprite
+Player Sprite,
 Enemy Sprite
 
 

@@ -2,7 +2,7 @@ How do you win?
 
 
 
-Endless Game - Score
+_Endless Game - Score_
 
 
 
@@ -10,31 +10,31 @@ How do you lose?
 
 
 
-Get hit by the moving cars.
+_Get hit by the moving cars._
 
 
 
 How do you play the game/ controls? 
 
 
-w - move up,
-s- move down,
-a- move left,
-d - move right,
+_w - move up,_
+_s- move down,_
+_a- move left,_
+_d - move right,_
 
  
 What sprites are involved? 
 
 
-Player Sprite,
-Car Sprite,
-Opposite facing car sprite,
-Road Sprite,
+_Player Sprite,_
+_Car Sprite,_
+_Opposite facing car sprite,_
+_Road Sprite,_
 
 
 How does each sprite behave?  
 
-None of the Sprite have animations.
+_None of the Sprite have animations._
 
 What variables/ constants will you need?  
 

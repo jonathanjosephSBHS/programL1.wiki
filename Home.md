@@ -38,33 +38,33 @@ None of the Sprite have animations.
 
 What variables/ constants will you need?  
 
-Variable canvas for the main background
+_____Variable canvas for the main background_____
 
-Variable difficulty to know the difficulty the player has inputted
+_____Variable difficulty to know the difficulty the player has inputted_____
 
-Variable name to know the name of the player
+_____Variable name to know the name of the player_____
 
-Variable lanes, cars, player to input the sprite
+_____Variable lanes, cars, player to input the sprite_____
 
-Variable player x and y pos, x and y speed to navigate it around the screen
+_____Variable player x and y pos, x and y speed to navigate it around the screen_____
 
-Variable left, right, up , down key presses indicating if the key is pressed or not
+_____Variable left, right, up , down key presses indicating if the key is pressed or not_____
 
-Constant Up left down right keys to assign w, a, s, d as movement keys
+_____Constant Up left down right keys to assign w, a, s, d as movement keys_____
 
-Variable Score which counts the score
+_____Variable Score which counts the score_____
 
-Variable Cars to make the array
+_____Variable Cars to make the array_____
 
-Variable total cars to input the amount of cars to put on screen
+_____Variable total cars to input the amount of cars to put on screen_____
 
-Variable car counter to indicate which car is being optimized
+_____Variable car counter to indicate which car is being optimized_____
 
-Variable Game run to enable and disable the losing screen
+_____Variable Game run to enable and disable the losing screen_____
 
-Constant Car Width and Car height to determine its size
+_____Constant Car Width and Car height to determine its size_____
 
-Variable carD to indicate which car is going which direction
+_____Variable carD to indicate which car is going which direction_____
 
 
 

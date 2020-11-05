@@ -1,7 +1,7 @@
-1. ________w - to move up________
+________w - to move up________
 
-2. ________s - to move down________
+________s - to move down________
 
-3. ________a - to move left________
+________a - to move left________
 
-4. ________d - to move right________
+________d - to move right________

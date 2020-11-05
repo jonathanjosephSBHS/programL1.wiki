@@ -1,3 +1,5 @@
+What are the controls?
+
 ________w - to move up________
 
 ________s - to move down________

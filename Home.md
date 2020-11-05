@@ -1,12 +1,15 @@
-How do you win? 
+Run Mania
 
+A mini game made by Jonathan Joseph
+
+Win Conditions
 
 
 ________Endless Game - Score________
 
 
 
-How do you lose? 
+Loss Conditions
 
 
 
@@ -14,22 +17,12 @@ _________Get hit by the moving cars._________
 
 
 
-How do you play the game/ controls? 
+Controls
 
-
-________w - move up,________
-________s- move down,________
-________a- move left,________
-________d - move right,________
-
- 
-What sprites are involved? 
-
-
-__________Player Sprite,__________
-__________Car Sprite,__________
-__________Opposite facing car sprite,__________
-__________Road Sprite,__________
+________w - to move up,________
+________s- to move down,________
+________a- to move left,________
+________d - to move right,________
 
 
 How does each sprite behave?  

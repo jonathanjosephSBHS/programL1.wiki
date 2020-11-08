@@ -1,29 +1,29 @@
 What variables/ constants will you need?  
 
-_____Variable canvas for the main background_____
+_____var canvas,canvasContext for the main display = _____
 
-_____Variable difficulty to know the difficulty the player has inputted_____
+_____var difficulty = '' to know the difficulty the player has inputted_____
 
-_____Variable name to know the name of the player_____
+_____var name = '' to know the name of the player_____
 
-_____Variable lanes, cars, player to input the sprite_____
+_____var lanes4 = new Image(); var car = new Image(); var car2 = new Image(); var player = new Image();to input the sprites_____
 
-_____Variable player x and y pos, x and y speed to navigate it around the screen_____
+_____var playerXpos = 350; and var playerYpos = 800 - PLAYER_HEIGHT; var playerXspeed = 5; and var playerYspeed = 5; to navigate it around the screen_____
 
-_____Variable left, right, up , down key presses indicating if the key is pressed or not_____
+_____var leftKeyPress = false; var rightKeyPress = false; var upKeyPress = false; var downKeyPress = false; indicating if the key is pressed or not_____
 
-_____Constant Up left down right keys to assign w, a, s, d as movement keys_____
+_____const LEFT_KEY = 65; const RIGHT_KEY = 68; const UP_KEY = 87; const DOWN_KEY = 83; to assign w, a, s, d as movement keys_____
 
-_____Variable Score which counts the score_____
+_____var score = 0; which counts the score_____
 
-_____Variable Cars to make the array_____
+_____var cars = []; to make the array_____
 
-_____Variable total cars to input the amount of cars to put on screen_____
+_____var totalCars = 8; to input the amount of cars to put on screen_____
 
-_____Variable car counter to indicate which car is being optimized_____
+_____var carCounter = 0; to indicate which car is being optimized_____
 
-_____Variable Game run to enable and disable the losing screen_____
+_____var gameRun = true; to enable and disable the losing screen_____
 
-_____Constant Car Width and Car height to determine its size_____
+_____const CAR_WIDTH = 100; and const CAR_HEIGHT = 50; to determine the size of the car_____
 
-_____Variable carD to indicate which car is going which direction_____
+_____var carD = ''; to indicate which car is going which direction_____

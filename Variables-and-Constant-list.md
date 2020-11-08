@@ -1,6 +1,6 @@
 What variables/ constants will you need?  
 
-_____var canvas,canvasContext for the main display = _____
+_____var canvas,canvasContext for the main display_____
 
 _____var difficulty = '' to know the difficulty the player has inputted_____
 

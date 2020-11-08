@@ -2,9 +2,9 @@ What variables/ constants will you need?
 
 _____var canvas,canvasContext for the main display_____
 
-_____var difficulty = '' to know the difficulty the player has inputted_____
+_____var difficulty = '' ,to know the difficulty the player has inputted_____
 
-_____var name = '' to know the name of the player_____
+_____var name = '' ,to know the name of the player_____
 
 _____var lanes4 = new Image(); var car = new Image(); var car2 = new Image(); var player = new Image();to input the sprites_____
 
@@ -27,3 +27,6 @@ _____var gameRun = true; to enable and disable the losing screen_____
 _____const CAR_WIDTH = 100; and const CAR_HEIGHT = 50; to determine the size of the car_____
 
 _____var carD = ''; to indicate which car is going which direction_____
+
+
+These are just some of the main variables used in the coding

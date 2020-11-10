@@ -1,4 +1,4 @@
-What variables/ constants will you need?  
+**_VARIABLE LIST_**
 
 _____var canvas,canvasContext for the main display_____
 
@@ -29,4 +29,26 @@ _____const CAR_WIDTH = 100; and const CAR_HEIGHT = 50; to determine the size of 
 _____var carD = ''; to indicate which car is going which direction_____
 
 
-These are just some of the main variables used in the coding
+These are just some of the main variables most commonly seen during coding
+
+_**FUNCTION LIST**_
+
+_____function mainloop to run the whole game in a repeating pattern_____
+
+_____function keyPressed to input when a key is pressed ( w,a,s,d )_____
+
+_____function keyReleased to input when a key is released ( w,a,s,d )_____
+
+_____function makecars to shift, change specific values relating to the car (carXspeed, carXpos etc)_____
+
+_____function drawcars to draw the cars on the canvas _____
+
+_____function movecars to input , speed, place of spawn, collide, loop through screen etc will work_____
+
+_____function playermove to connect the keybinds and using if statements to make the player move on screen_____
+
+_____function colorRect to display anything related to flat colors ( losing screen )_____
+
+_____function drawImg to display any images ( car, lanes, player etc )_____
+
+_____function drawText to display any sort of text ( Score, losing screen )_____

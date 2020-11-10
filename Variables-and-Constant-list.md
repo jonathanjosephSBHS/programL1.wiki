@@ -2,7 +2,7 @@
 
 var canvas,canvasContext for the main display
 
-_____var difficulty = '' ,to know the difficulty the player has inputted
+var difficulty = '' ,to know the difficulty the player has inputted
 
 var name = '' ,to know the name of the player
 
